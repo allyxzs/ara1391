@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 530" role="img" aria-label="Tension and narrative richness by scenario">
+<rect width="920" height="530" fill="#150826"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#f3e8ff">ARA 1391 — Tension vs narrative richness by scenario (0-10)</text>
+<rect x="40" y="66" width="26" height="14" rx="4" fill="#8b5cf6"/><text x="74" y="78" font-family="monospace" font-size="15" fill="#ddd6fe">tension</text><rect x="170" y="66" width="26" height="14" rx="4" fill="#e879f9"/><text x="204" y="78" font-family="monospace" font-size="15" fill="#fae8ff">richness</text>
+<text x="40" y="128" font-family="monospace" font-size="16" fill="#e9d5ff">2028 · The Quiet Grid</text>
+<rect x="360" y="108" width="180.6" height="18" rx="6" fill="#8b5cf6"/><text x="550.6" y="123" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">4.20</text>
+<rect x="360" y="134" width="328.9" height="18" rx="6" fill="#e879f9"/><text x="699.0" y="149" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">7.65</text>
+<text x="40" y="204" font-family="monospace" font-size="16" fill="#e9d5ff">2032 · Cities That Breathe</text>
+<rect x="360" y="184" width="240.8" height="18" rx="6" fill="#8b5cf6"/><text x="610.8" y="199" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">5.60</text>
+<rect x="360" y="210" width="395.6" height="18" rx="6" fill="#e879f9"/><text x="765.6" y="225" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">9.20</text>
+<text x="40" y="280" font-family="monospace" font-size="16" fill="#e9d5ff">2038 · The Long Classroom</text>
+<rect x="360" y="260" width="206.4" height="18" rx="6" fill="#8b5cf6"/><text x="576.4" y="275" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">4.80</text>
+<rect x="360" y="286" width="296.7" height="18" rx="6" fill="#e879f9"/><text x="666.7" y="301" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">6.90</text>
+<text x="40" y="356" font-family="monospace" font-size="16" fill="#e9d5ff">2045 · Ocean Ledgers</text>
+<rect x="360" y="336" width="348.3" height="18" rx="6" fill="#8b5cf6"/><text x="718.3" y="351" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">8.10</text>
+<rect x="360" y="362" width="430.0" height="18" rx="6" fill="#e879f9"/><text x="800.0" y="377" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">10.00</text>
+<text x="40" y="432" font-family="monospace" font-size="16" fill="#e9d5ff">2055 · Archive of Tomorrows</text>
+<rect x="360" y="412" width="129.0" height="18" rx="6" fill="#8b5cf6"/><text x="499.0" y="427" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">3.00</text>
+<rect x="360" y="438" width="294.5" height="18" rx="6" fill="#e879f9"/><text x="664.5" y="453" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff">6.85</text>
+</svg>
